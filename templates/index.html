@@ -33,15 +33,14 @@
     <section class="hero container" id="home">
       <div class="hero-copy reveal">
         <div class="eyebrow"><span class="status-dot"></span> OPEN TO LEARNING & COLLABORATION</div>
-        <p class="hero-kicker">HELLO, I'M</p>
-        <h1>Confidence<br><span>Ugochukwu.</span></h1>
-        <div class="profile-details">
-          <a class="verification-link" href="https://www.linkedin.com/trust/verification/?isDeepLinkToCCT=true&verificationUrl=https%3A%2F%2Fwww.linkedin.com%2Fverify%2F%3FentryPoint%3Dselfview_topcard" target="_blank" rel="noreferrer">
-            <span class="verification-icon">✓</span> Get verified on LinkedIn <span class="external-arrow">↗</span>
-          </a>
-          <p class="profile-affiliation">Student at <strong>Learn2Earn Community</strong></p>
-          <p class="profile-location"><span aria-hidden="true">⌖</span> Otukpo, Benue State, Nigeria</p>
-          <a class="profile-contact" href="https://www.linkedin.com/in/confidence-ugochukwu-2b0259433/overlay/contact-info/" target="_blank" rel="noreferrer">Contact info <span>↗</span></a>
+        <div class="hero-identity">
+          <div class="profile-photo-wrap">
+            <img class="profile-photo" src="{{ url_for('static', filename='images/profile.webp') }}" alt="Portrait of Confidence Ugochukwu">
+          </div>
+          <div class="hero-identity-copy">
+            <p class="hero-kicker">HELLO, I'M</p>
+            <h1>Confidence<br><span>Ugochukwu.</span></h1>
+          </div>
         </div>
         <h2>Aspiring AI Engineer <i>&</i> Python Developer</h2>
         <p class="hero-description">I’m learning by building — creating practical software, strengthening my engineering foundations, and exploring how intelligent systems can solve real-world problems.</p>
@@ -54,12 +53,7 @@
       <div class="hero-visual reveal">
         <div class="visual-frame">
           <div class="visual-top"><span>MY APPROACH</span><span class="window-dots">● ● ●</span></div>
-          <div class="visual-split">
-            <div class="profile-photo-wrap">
-              <img class="profile-photo" src="{{ url_for('static', filename='images/profile.webp') }}" alt="Portrait of Confidence Ugochukwu">
-              <p class="profile-photo-caption">CONFIDENCE UGOCHUKWU</p>
-            </div>
-            <div class="code-card">
+          <div class="code-card">
               <div class="code-line"><span class="line-no">01</span><span><em>class</em> <strong>Developer</strong>:</span></div>
               <div class="code-line"><span class="line-no">02</span><span class="indent"><em>def</em> <strong>__init__</strong>(self):</span></div>
               <div class="code-line"><span class="line-no">03</span><span class="indent-two">self.learn = <b class="string">"every day"</b></span></div>
@@ -70,7 +64,6 @@
               <div class="code-line"><span class="line-no">08</span><span class="indent-two">]</span></div>
               <div class="code-line"><span class="line-no">09</span><span class="indent"><em>return</em> <b class="accent-code">progress</b></span></div>
               <div class="code-cursor"></div>
-            </div>
           </div>
           <div class="visual-bottom"><span>PYTHON // LEARNING IN PUBLIC</span><span class="pulse">● ACTIVE</span></div>
         </div>
