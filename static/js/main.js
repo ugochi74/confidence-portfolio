@@ -35,3 +35,37 @@ if ("IntersectionObserver" in window) {
 } else {
   revealItems.forEach((item) => item.classList.add("visible"));
 }
+
+
+// Open a project's plain-language overview when its card is selected.
+document.querySelectorAll(".project-card").forEach((card) => {
+  const dialog = card.querySelector(".project-dialog");
+  const closeButton = card.querySelector(".dialog-close");
+
+  if (!dialog) return;
+
+  const openDialog = () => {
+    if (!dialog.open) dialog.showModal();
+  };
+
+  card.addEventListener("click", (event) => {
+    if (event.target.closest("a, button")) return;
+    openDialog();
+  });
+
+  card.addEventListener("keydown", (event) => {
+    if (event.target !== card) return;
+    if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      openDialog();
+    }
+  });
+
+  if (closeButton) {
+    closeButton.addEventListener("click", () => dialog.close());
+  }
+
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+});
