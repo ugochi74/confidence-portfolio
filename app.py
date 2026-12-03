@@ -28,6 +28,14 @@ PROJECTS = [
         "featured": False,
     },
     {
+        "name": "Expense Tracker REST API",
+        "category": "Python · Flask · REST API",
+        "description": "A personal expense management API for recording and managing transactions, reviewing expense totals, filtering and sorting records, and converting amounts between currencies.",
+        "status": "Project repository",
+        "link": "https://github.com/ugochi74/expense-tracker",
+        "featured": True,
+    },
+    {
         "name": "The AI Forge",
         "category": "AI Engineering · Learning",
         "description": "A structured, hands-on learning repository documenting mathematics foundations and the building blocks of AI engineering.",
