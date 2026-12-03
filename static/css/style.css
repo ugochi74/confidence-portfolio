@@ -55,3 +55,23 @@
   .profile-photo{height:185px}
   .hero-identity-copy h1{font-size:clamp(30px,8vw,43px)}
 }
+
+
+/* Prominent portrait beside the introduction, aligned on its right */
+.hero-identity{display:flex;align-items:center;gap:26px}
+.hero-identity-copy{order:1;flex:1 1 auto}
+.profile-photo-wrap{order:2;flex:0 0 330px;width:330px;padding:11px;border-radius:18px}
+.profile-photo{height:410px;object-fit:cover;object-position:center 25%;border-radius:11px}
+.hero-identity-copy h1{font-size:clamp(32px,3.8vw,50px);line-height:1.08}
+@media(max-width:850px){
+  .hero-identity{gap:18px}
+  .profile-photo-wrap{flex-basis:245px;width:245px;padding:9px}
+  .profile-photo{height:310px}
+  .hero-identity-copy h1{font-size:clamp(30px,4.5vw,43px)}
+}
+@media(max-width:650px){
+  .hero-identity{gap:14px}
+  .profile-photo-wrap{flex-basis:170px;width:170px;padding:7px}
+  .profile-photo{height:215px}
+  .hero-identity-copy h1{font-size:clamp(27px,7.2vw,38px)}
+}
