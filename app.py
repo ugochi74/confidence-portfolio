@@ -6,7 +6,8 @@ PROJECTS = [
     {
         "name": "Personal Blog",
         "category": "Flask · Content Management",
-        "description": "A personal publishing platform with article pages and an admin area for creating, editing, and managing posts.",
+        "description": "A website where visitors can read published articles, explore ideas, and keep up with new posts.",
+        "details": "A personal publishing website where visitors can read articles and explore ideas. It also includes a private admin area for managing the content that appears on the site."",
         "status": "Live website",
         "link": "https://github.com/ugochi74/personal-blog",
         "live_link": "https://personal-blog-wxjr.onrender.com",
@@ -15,7 +16,8 @@ PROJECTS = [
     {
         "name": "Jewelry Store",
         "category": "Web Development",
-        "description": "A web project focused on presenting a jewelry business online with a clear, customer-friendly experience.",
+        "description": "A website project designed to help a jewelry business present its products and information to customers.",
+        "details": "A website project focused on presenting a jewelry business online. The goal is to give visitors a clear, customer-friendly way to explore the business and its jewelry offering."",
         "status": "Project repository",
         "link": "https://github.com/ugochi74/jewerystore",
         "live_link": None,
@@ -24,7 +26,8 @@ PROJECTS = [
     {
         "name": "Word Matching",
         "category": "Python · Flask · JavaScript",
-        "description": "An interactive vocabulary game with themed word categories, difficulty levels, timed rounds, streak tracking, and randomized questions.",
+        "description": "A learning game that helps players practise vocabulary by matching words with their meanings.",
+        "details": "An educational word game where players practise vocabulary through themed questions. It includes different difficulty levels, timed rounds, random questions, and streak tracking to make learning more engaging."",
         "status": "Live website",
         "link": "https://github.com/ugochi74/word-matching",
         "live_link": "https://word-matching-u110.onrender.com",
@@ -33,7 +36,8 @@ PROJECTS = [
     {
         "name": "Expense Tracker REST API",
         "category": "Python · Flask · REST API",
-        "description": "A personal expense management API for recording and managing transactions, reviewing expense totals, filtering and sorting records, and converting amounts between currencies.",
+        "description": "A tool for recording spending, reviewing expense totals, organising transactions, and converting amounts between currencies.",
+        "details": "A personal finance project that helps organise expense information. It supports recording transactions, checking totals, finding and sorting records, and converting amounts between currencies."",
         "status": "Live website",
         "link": "https://github.com/ugochi74/expense-tracker",
         "live_link": "https://expense-tracker-3-r2ta.onrender.com/",
@@ -42,7 +46,8 @@ PROJECTS = [
     {
         "name": "The AI Forge",
         "category": "AI Engineering · Learning",
-        "description": "A structured, hands-on learning repository documenting mathematics foundations and the building blocks of AI engineering.",
+        "description": "A learning repository that documents practical study of mathematics and the foundations behind artificial intelligence.",
+        "details": "A learning project that records a step-by-step journey through the mathematics and core ideas used in artificial intelligence. It includes practical code and notes from the topics being studied."",
         "status": "Learning in progress",
         "link": "https://github.com/ugochi74/The-AI-Forge",
         "live_link": None,
@@ -51,7 +56,8 @@ PROJECTS = [
     {
         "name": "CampusFlow",
         "category": "Python · Application Development",
-        "description": "An application project involving validation, search functionality, and practical software development workflows.",
+        "description": "An application project exploring ways to make campus-related information and tasks easier to organise.",
+        "details": "A software project focused on campus-related workflows. Its development work includes input validation and search features, with the aim of making information and tasks easier to work with."",
         "status": "In progress",
         "link": None,
         "live_link": None,
