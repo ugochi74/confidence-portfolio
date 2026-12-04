@@ -77,28 +77,33 @@ SKILLS = [
 
 TIMELINE = [
     {
-        "label": "Programming foundations",
-        "detail": "Building confidence with Python, functions, loops, conditionals, and writing small programs.",
-        "state": "Foundation",
-    },
-    {
-        "label": "Web application development",
-        "detail": "Creating Flask applications and learning how routes, templates, authentication, and static assets work together.",
-        "state": "Building",
-    },
-    {
-        "label": "Git and project workflow",
-        "detail": "Practising repository management, commits, documentation, and maintaining projects on GitHub.",
-        "state": "Practising",
-    },
-    {
-        "label": "Mathematics for AI",
-        "detail": "Studying vectors, matrices, dot products, cosine similarity, linear layers, ReLU, and vector spaces.",
+        "label": "Python programming",
+        "detail": "Building practical programming skills by working with variables, data structures, functions, loops, conditionals, and small applications.",
         "state": "Learning",
     },
     {
-        "label": "AI engineering",
-        "detail": "Working toward deeper understanding of machine learning, neural networks, Generative AI, and intelligent systems.",
+        "label": "Go programming",
+        "detail": "Developing familiarity with Go syntax, core programming concepts, and writing simple, structured programs.",
+        "state": "Learning",
+    },
+    {
+        "label": "Flask and backend development",
+        "detail": "Building web applications with Flask and practising routes, templates, form handling, and application structure.",
+        "state": "Building",
+    },
+    {
+        "label": "HTML, CSS, and JavaScript",
+        "detail": "Creating and improving web interfaces with HTML structure, CSS styling, and JavaScript interactivity.",
+        "state": "Practising",
+    },
+    {
+        "label": "Git and GitHub",
+        "detail": "Managing project versions, making clear commits, maintaining repositories, and documenting development work.",
+        "state": "Practising",
+    },
+    {
+        "label": "Problem solving",
+        "detail": "Strengthening logical thinking by breaking tasks into smaller steps, debugging code, and building practical projects.",
         "state": "Ongoing",
     },
 ]
