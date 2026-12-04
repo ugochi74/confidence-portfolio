@@ -67,14 +67,12 @@ PROJECTS = [
 
 SKILLS = [
     ("Python", "Programming"),
+    ("Go Language", "Programming"),
     ("Flask", "Backend web development"),
     ("HTML & CSS", "Web fundamentals"),
     ("JavaScript", "Frontend fundamentals"),
     ("Git & GitHub", "Version control"),
     ("Linear Algebra", "AI foundations"),
-    ("Machine Learning", "Learning focus"),
-    ("Generative AI", "Learning focus"),
-    ("Neural Networks", "AI foundations"),
     ("Problem Solving", "Engineering practice"),
 ]
 
