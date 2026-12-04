@@ -72,7 +72,6 @@ SKILLS = [
     ("HTML & CSS", "Web fundamentals"),
     ("JavaScript", "Frontend fundamentals"),
     ("Git & GitHub", "Version control"),
-    ("Linear Algebra", "AI foundations"),
     ("Problem Solving", "Engineering practice"),
 ]
 
